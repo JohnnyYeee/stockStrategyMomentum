@@ -1,35 +1,35 @@
 Mom 12-1 动量策略 · 前10 等权 · 月度换仓
-数据日 2026-11-30   生成 2026-12-01 10:13 UTC
-合格 498/503 只 · 持仓 10 只等权各 10% · 下次换仓 ~2026-12-14 (每月第10个交易日)
+数据日 2026-12-02   生成 2026-12-02 16:27 UTC
+合格 497/503 只 · 持仓 10 只等权各 10% · 下次换仓 ~2027-01-14 (每月第10个交易日)
 信号: 动量分 = 复权价[t-21]/复权价[t-252]-1 · 过滤 价格>$5 · 成本假设 单边15bps
 
  # ★ 持 代码          12-1动量     近1月     12月         现价  板块                     名称
 ------------------------------------------------------------------------------------------------------------
- 1   ● MRNA       +790.7%   +9.4% +874.8%     243.80  Health Care            Moderna
- 2   ● MU         +306.2%  -26.1% +200.2%     690.46  Information Technology Micron Technology
- 3   ● DELL       +260.6%  -30.9% +149.0%     328.40  Information Technology Dell Technologies
- 4   ● LITE       +198.3%  -40.1%  +78.6%     550.74  Information Technology Lumentum
- 5   ● HPE        +178.4%  -24.2% +111.1%      44.65  Information Technology Hewlett Packard Enterprise
- 6   ● OKTA       +175.4%   -2.6% +168.4%     216.20  Information Technology Okta, Inc.
- 7   ● AMD        +164.4%  -24.5%  +99.7%     427.78  Information Technology Advanced Micro Devices
- 8   ● STX        +158.8%  -19.5% +108.2%     563.59  Information Technology Seagate Technology
- 9   ● WDC        +151.1%  -18.7% +104.3%     321.63  Information Technology Western Digital
-10   ● INTC       +150.1%  -35.7%  +60.8%      59.20  Information Technology Intel
-11     MRVL       +149.3%  -33.6%  +65.5%     144.93  Information Technology Marvell Technology
-12     MPC        +128.2%  -13.8%  +96.6%     371.64  Energy                 Marathon Petroleum
-13     VLO        +123.7%  -11.4%  +98.3%     339.65  Energy                 Valero Energy
-14     ILMN       +123.4%  -26.6%  +64.1%     212.99  Health Care            Illumina, Inc.
-15     BE         +119.8%  -13.4%  +90.3%     192.42  Industrials            Bloom Energy
-16     APA        +114.8%   -9.2%  +95.0%      46.77  Energy                 APA Corporation
-17     CRL        +110.2%   -7.8%  +93.7%     346.64  Health Care            Charles River Laboratories
-18     CRWD       +108.3%   -9.9%  +87.6%     235.24  Information Technology CrowdStrike
-19     PSX        +107.0%   -9.7%  +87.0%     245.92  Energy                 Phillips 66
-20     PANW       +105.3%   +6.1% +117.9%     403.96  Information Technology Palo Alto Networks
-21     NTAP       +103.0%  -22.5%  +57.3%     169.20  Information Technology NetApp
-22     TXN         +92.4%   -8.7%  +75.8%     284.44  Information Technology Texas Instruments
-23     TWLO        +90.5%  -22.5%  +47.6%     187.48  Information Technology Twilio
-24     VTRS        +84.7%   +6.1%  +95.9%      20.24  Health Care            Viatris
-25     TRGP        +83.1%   -6.8%  +70.6%     289.83  Energy                 Targa Resources
+ 1   ● MRNA       +814.0%  +15.9% +959.6%     256.00  Health Care            Moderna
+ 2   ● SNDK       +411.5%  -35.2% +231.7%      87.14  Information Technology Sandisk
+ 3   ● MU         +247.1%  -12.7% +203.1%     728.06  Information Technology Micron Technology
+ 4   ● DELL       +200.5%  -10.6% +168.7%     351.24  Information Technology Dell Technologies
+ 5   ● HPE        +137.5%  -10.7% +112.2%      45.73  Information Technology Hewlett Packard Enterprise
+ 6   ● OKTA       +129.3%  +11.0% +154.4%     205.18  Information Technology Okta, Inc.
+ 7   ● MPC        +122.0%  -11.0%  +97.6%     381.98  Energy                 Marathon Petroleum
+ 8   ● STX        +121.1%   -1.1% +118.8%     587.44  Information Technology Seagate Technology
+ 9   ● LITE       +115.3%  -15.9%  +81.0%     575.31  Information Technology Lumentum
+10   ● VLO        +114.4%   -7.0%  +99.4%     353.52  Energy                 Valero Energy
+11     AMD        +112.4%   -2.3% +107.6%     456.25  Information Technology Advanced Micro Devices
+12     WDC        +107.4%   -2.2% +102.9%     331.16  Information Technology Western Digital
+13     PSX        +100.9%   -7.4%  +86.0%     253.31  Energy                 Phillips 66
+14     APA         +98.6%   -0.7%  +97.2%      48.46  Energy                 APA Corporation
+15     BE          +98.4%  +13.3% +124.8%     222.41  Industrials            Bloom Energy
+16     CRL         +92.3%   +7.2% +106.2%     363.04  Health Care            Charles River Laboratories
+17     CRWD        +91.9%   -5.8%  +80.8%     227.90  Information Technology CrowdStrike
+18     MRVL        +88.5%  -12.4%  +65.1%     150.19  Information Technology Marvell Technology
+19     PANW        +87.4%  +12.0% +109.8%     393.89  Information Technology Palo Alto Networks
+20     TXN         +83.5%   -5.2%  +74.1%     286.45  Information Technology Texas Instruments
+21     VTRS        +78.6%   +8.4%  +93.6%      20.11  Health Care            Viatris
+22     TGT         +78.1%   +9.5%  +95.1%     172.24  Consumer Staples       Target Corporation
+23     ILMN        +76.0%   -4.3%  +68.5%     216.87  Health Care            Illumina, Inc.
+24     CNC         +75.6%   -2.0%  +72.1%      65.19  Health Care            Centene Corporation
+25     NUE         +74.8%   -7.8%  +61.2%     256.08  Materials              Nucor
 
 ● = 本期持仓  □ = 动量进前10但板块满员被顺延  ★ = AI增量名单(tickers.txt, 非标普成分)
 注: 研究用途,非投资建议。结构化数据见 data.json;历史见 data/<日期>.json。
