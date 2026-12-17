@@ -1,35 +1,35 @@
 Mom 12-1 动量策略 · 前10 等权 · 月度换仓
-数据日 2026-12-14   生成 2026-12-16 09:38 UTC
-合格 500/503 只 · 持仓 10 只等权各 10% · 今日为换仓日 (每月第10个交易日)
+数据日 2026-12-15   生成 2026-12-17 01:38 UTC
+合格 500/503 只 · 持仓 10 只等权各 10% · 下次换仓 ~2027-01-14 (每月第10个交易日)
 信号: 动量分 = 复权价[t-21]/复权价[t-252]-1 · 过滤 价格>$5 · 成本假设 单边15bps
 
  # ★ 持 代码          12-1动量     近1月     12月         现价  板块                     名称
 ------------------------------------------------------------------------------------------------------------
- 1   ● MRNA       +680.8%   -1.8% +666.7%     227.18  Health Care            Moderna
- 2   ● SNDK       +288.0%  -26.4% +185.4%      86.20  Information Technology Sandisk
- 3   ● MU         +209.3%   -7.4% +186.5%     739.65  Information Technology Micron Technology
- 4   ● DELL       +170.6%  -19.5% +117.7%     298.61  Information Technology Dell Technologies
- 5   ● AMD        +164.3%  -30.2%  +84.5%     408.50  Information Technology Advanced Micro Devices
- 6   ● MPC        +123.2%  -16.4%  +86.6%     344.20  Energy                 Marathon Petroleum
- 7   ● VLO        +121.3%  -11.4%  +96.2%     331.09  Energy                 Valero Energy
- 8   ● HPE        +108.1%  -17.1%  +72.6%      41.45  Information Technology Hewlett Packard Enterprise
- 9   ● OKTA       +101.5%   +7.6% +116.7%     196.33  Information Technology Okta, Inc.
-10   ● SN          +92.8%   +8.7% +109.5%     239.26  Consumer Discretionary SharkNinja
-11     APA         +88.9%  -16.9%  +57.0%      39.61  Energy                 APA Corporation
-12     PSX         +87.1%  -10.4%  +67.7%     234.33  Energy                 Phillips 66
-13     BE          +85.3%  -12.5%  +62.1%     176.65  Industrials            Bloom Energy
-14     MRVL        +84.2%  -10.3%  +65.2%     147.51  Information Technology Marvell Technology
-15     VTRS        +82.5%   -4.5%  +74.3%      19.61  Health Care            Viatris
-16     STX         +78.1%   -3.6%  +71.8%     525.71  Information Technology Seagate Technology
-17     CRWD        +77.6%   -1.1%  +75.7%     227.34  Information Technology CrowdStrike
-18     TXN         +75.8%  -16.2%  +47.3%     261.85  Information Technology Texas Instruments
-19     CRL         +75.3%   -5.7%  +65.3%     321.46  Health Care            Charles River Laboratories
-20     CNC         +73.7%  -14.5%  +48.5%      60.08  Health Care            Centene Corporation
-21     TGT         +71.7%   +1.2%  +73.8%     162.87  Consumer Staples       Target Corporation
-22     PANW        +69.5%  +33.3% +126.0%     430.13  Information Technology Palo Alto Networks
-23     HUM         +68.7%   -7.9%  +55.4%     408.82  Health Care            Humana
-24     LITE        +67.9%   -7.9%  +54.5%     575.05  Information Technology Lumentum
-25     WDC         +66.4%   +1.4%  +68.7%     315.35  Information Technology Western Digital
+ 1   ● MRNA       +658.2%   -2.1% +642.1%     218.63  Health Care            Moderna
+ 2   ● SNDK       +329.2%  -25.7% +219.1%      82.25  Information Technology Sandisk
+ 3   ● MU         +223.1%   -4.5% +208.6%     743.26  Information Technology Micron Technology
+ 4   ● DELL       +167.9%  -13.4% +131.9%     298.30  Information Technology Dell Technologies
+ 5   ● AMD        +153.4%  -22.1%  +97.3%     415.79  Information Technology Advanced Micro Devices
+ 6   ● VLO        +129.0%  -13.5%  +98.0%     327.20  Energy                 Valero Energy
+ 7   ● MPC        +125.8%  -18.9%  +83.1%     335.30  Energy                 Marathon Petroleum
+ 8   ● HPE        +106.0%  -11.4%  +82.5%      42.64  Information Technology Hewlett Packard Enterprise
+ 9   ● OKTA       +102.8%  +12.9% +129.0%     206.54  Information Technology Okta, Inc.
+10   ● BE         +102.1%   -7.2%  +87.6%     178.16  Industrials            Bloom Energy
+11     SN         +100.9%   +7.5% +116.0%     243.33  Consumer Discretionary SharkNinja
+12     APA         +92.2%  -21.4%  +50.9%      38.05  Energy                 APA Corporation
+13     PSX         +91.2%  -12.7%  +66.8%     229.95  Energy                 Phillips 66
+14     MRVL        +86.0%   -4.8%  +77.0%     149.16  Information Technology Marvell Technology
+15     STX         +84.7%   -3.3%  +78.6%     510.69  Information Technology Seagate Technology
+16     LITE        +83.9%   -1.9%  +80.4%     585.28  Information Technology Lumentum
+17     VTRS        +82.9%   -8.1%  +68.0%      19.01  Health Care            Viatris
+18     CRWD        +79.6%   +2.3%  +83.6%     231.75  Information Technology CrowdStrike
+19     CRL         +75.1%   -5.0%  +66.4%     321.22  Health Care            Charles River Laboratories
+20     CNC         +74.5%  -17.4%  +44.1%      58.88  Health Care            Centene Corporation
+21     TXN         +72.9%  -14.7%  +47.5%     259.04  Information Technology Texas Instruments
+22     TGT         +72.1%   -1.8%  +69.0%     158.61  Consumer Staples       Target Corporation
+23     HUM         +69.8%   -7.3%  +57.4%     417.03  Health Care            Humana
+24     PANW        +68.1%  +36.4% +129.3%     439.64  Information Technology Palo Alto Networks
+25     WDC         +67.8%   +6.0%  +77.9%     313.16  Information Technology Western Digital
 
 ● = 本期持仓  □ = 动量进前10但板块满员被顺延  ★ = AI增量名单(tickers.txt, 非标普成分)
 注: 研究用途,非投资建议。结构化数据见 data.json;历史见 data/<日期>.json。
